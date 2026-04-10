@@ -1,0 +1,142 @@
+
+:root {
+    --pink-light: #ffdde1;
+    --pink-dark: #ee9ca7;
+    --magenta-sweet: #ff4e50;
+    --white-soft: #fffafa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--white-soft);
+    overflow-x: hidden;
+}
+
+
+.header-pink {
+    height: 60vh;
+    background: linear-gradient(135deg, rgba(238, 156, 167, 0.8), rgba(255, 221, 225, 0.8)), 
+                url('https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(3rem, 10vw, 5rem);
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+}
+
+.btn-helado {
+    background: white;
+    color: var(--pink-dark);
+    border: none;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-helado:hover {
+    background: var(--magenta-sweet);
+    color: white;
+    transform: scale(1.1);
+}
+
+
+.nav-flex {
+    background: white;
+    padding: 1rem 5%;
+    border-bottom: 2px solid var(--pink-light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo i { color: var(--pink-dark); font-size: 2rem; }
+
+.menu a {
+    color: var(--pink-dark);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+
+.contenedor-flex-helados {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 25px;
+}
+
+.caja-helado {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border: 1px solid var(--pink-light);
+}
+
+.caja-helado img { width: 100%; height: 250px; object-fit: cover; }
+
+.cuerpo { padding: 25px; text-align: center; }
+
+.cuerpo h3 { font-family: 'Pacifico', cursive; color: var(--pink-dark); }
+
+.cuerpo i { color: var(--magenta-sweet); font-size: 1.5rem; }
+
+/* --- TESTIMONIOS FLEX --- */
+.contenedor-testimonios-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 10%;
+}
+
+.test-bubble {
+    flex: 1 1 350px;
+    background: linear-gradient(to bottom right, #ffffff, #fff0f1);
+    padding: 40px;
+    border-radius: 30px 30px 0 30px;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(238, 156, 167, 0.2);
+}
+
+.test-bubble i { font-size: 2.5rem; color: var(--pink-dark); }
+
+.autor { display: block; margin-top: 15px; font-weight: bold; color: var(--magenta-sweet); }
+
+
+.footer-pink {
+    background: linear-gradient(to right, var(--pink-dark), var(--magenta-sweet));
+    color: white;
+    padding: 50px 20px;
+    margin-top: 50px;
+}
+
+.titulo-seccion {
+    font-family: 'Pacifico', cursive;
+    color: var(--pink-dark);
+    font-size: 2.5rem;
+}
+
+
+@media (max-width: 768px) {
+    .menu { display: none; } 
+    .contenedor-testimonios-flex { flex-direction: column; align-items: center; }
+}
